@@ -1,0 +1,166 @@
+    @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: "Roboto Condensed", sans-serif;
+      display: flex;
+    }
+
+   
+    .sidebar {
+      width: 200px;
+      background: linear-gradient(to bottom, #326ddf, #72b9e5, rgb(0, 102, 255));
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      left: 0;
+      top: 50px; 
+      padding-top: 10px;
+      z-index: 50;
+    }
+
+    .sidebar a {
+      padding: 12px 20px;
+      text-decoration: none;
+      color: white;
+      display: block;
+      transition: 0.3s;
+      font-weight:bolder;
+      border-radius: 5px;
+      margin: 5px 10px;
+    }
+
+    .sidebar a:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateX(5px);
+    }
+
+    
+    .Stunav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(to right, #4e8ee9,white, #72b9e5 );
+      padding: 0 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      z-index: 100;
+    }
+
+    
+    .Stunav h3 {
+      color: white;
+      font-size: 18px;
+      margin: 0;
+    }
+
+   
+    .logo {
+      font-size: 22px;
+      margin-left: 10px;
+    }
+
+    
+    .NewComplain a {
+      background-color: white;
+      color: #326ddf;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .NewComplain a:hover {
+      background-color: #326ddf;
+      color: white;
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    
+    main {
+      margin-left: 200px; 
+      margin-top: 60px;   
+      padding: 20px;
+      flex: 1;
+    }
+
+.blocks {
+  display: flex;
+  justify-content: space-between; 
+  align-items: stretch;
+  gap: 15px; 
+  overflow-x: auto; 
+  padding: 10px 0;
+}
+
+.blocks .block {
+  flex: 1; 
+  min-width: 180px; 
+  max-width: 200px;
+  background-color: #ffffffcc; 
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  padding: 15px;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+
+.block.a { border-color: #6aa3dd; } 
+.block.b { border-color: #6ed3a6; } 
+.block.c { border-color: #f0b16e; } 
+.block.d { border-color: #e68ed0; } 
+.block.e { border-color: #a998f7; } 
+
+
+.block:hover {
+  transform: scale(1.05);
+  background-color: #f8faff;
+}
+
+
+
+    .student-profile {
+      margin-top: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.814);
+    }
+
+    .recent-complaints {
+      margin-top: 40px;
+    }
+
+    .quick-actions {
+      margin-top: 20px;
+    }
+
+    .quick-actions button {
+      margin-right: 10px;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      background: #326ddf;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .quick-actions button:hover {
+      background: #264bb8;
+      transform: scale(1.05);
+    }

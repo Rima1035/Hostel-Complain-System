@@ -1,0 +1,92 @@
+     @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+   
+   body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #8edcfd, #e0f2fe, #187fed);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0%;
+        margin-top: 1%;
+
+    }
+
+    h1 {
+        color: #6484dc;
+        border-radius: 2px;
+        display: inline-block;
+        margin-bottom: 20px;
+    }
+
+    .Login {
+        border: 5px;
+        border-radius: 6px;
+        color: #6484dc;
+        padding: 40px 40px;
+        font-family: "Roboto Condensed", sans-serif;
+        font-weight: bold;
+        font-size: medium;
+        text-align: center;
+        background:  #e0f2fe;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+         width: 400px; 
+    max-width: 90%;
+    height: 550px;
+    }
+
+    .form {
+        text-align: left;
+        margin-bottom: 15px;
+    }
+
+    label {
+        display: block;
+        font-weight: bold;
+        color: #4a6cf7;
+        margin-bottom: 0; 
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #4464f2;
+        border-radius: 5px;
+        font-size: 14px;
+        outline: none;
+        margin-bottom: 3px;
+        border: 1px rgb(141, 150, 236); 
+    }
+    .input-field{
+        width: 100%;
+        height: 40px;
+        background-color: rgb(243, 243, 243);
+       border: 1px solid #4464f2;
+       border-radius: 6px;
+    }
+
+    input:focus {
+        border-color: #2446ef;
+        box-shadow: 0 0 5px rgba(106, 90, 205, 0.2);
+    }
+
+    .Submit {
+        border: 3px #38bdf8;
+        border-radius: 3px;
+        color: #1d4ed8;
+        padding: 10px 20px;
+        font-family: "Roboto Condensed", sans-serif;
+        font-weight: bold;
+        font-size: medium;
+        transition: all 0.3s ease;
+        background: linear-gradient(white, #57A8FF);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .Submit:hover {
+        background:linear-gradient(#57A8FF, white);
+        transform: scale(1.05);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }

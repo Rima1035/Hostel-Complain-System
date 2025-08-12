@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #7db3ec, #ede9fe, #9adbe8);
+    color: #333;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1e293b;
+    box-shadow: 0 3px 10px rgba(12, 9, 9, 0.1);
+
+}
+
+.logo img {
+    width: 30px;
+    height: 30px;
+
+}
+
+.logo {
+    display: flex;
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    align-items: center;
+    font-size: medium;
+    color: #1d4ed8;
+}
+
+.navitems {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex: 1;
+}
+
+.navlist {
+    border: 5px;
+    border-radius: 6px;
+    row-gap: 2px;
+    color: #1d4ed8;
+    padding: 3px 8px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    transition: all 0.3s ease;
+    background-color: #e0f2fe;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+.navlist:hover {
+    background-color: #89e7f2;
+}
+
+.Signin {
+    border: 5px;                                                         
+    border-radius: 3px;
+    color: #1d4ed8;
+    row-gap: 2px;
+    padding: 2px 5px;
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: bold;
+    font-size: medium;
+    outline: none;
+    display: flex;
+    justify-content: flex-end;
+    transition: all 0.3s ease;
+    background-color: #e0f2fe;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+}
+.Signin:hover{
+    background-color: #89e7f2;
+    opacity: 0.9;
+
+}
+  .Signin1 {
+     color: #1d4ed8;
+     text-decoration: none;
+ }
+
+  .Signin1:hover {
+     color: #89e7f2;
+     text-decoration: none;
+ }
+
+ .Signin1:visited {
+     color:#1d4ed8 ;
+     text-decoration: none;
+ }
+
+
+ .input-field {
+         width: 99%;
+        padding: 12px;
+        border: 1px solid #ddd;
+         border-radius: 8px;
+        font-size: 14px;
+        margin-bottom: 15px;
+        outline: none;
+        transition: 0.3s;
+ }
+
+
+ 

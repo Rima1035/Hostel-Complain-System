@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warden Dashboard</title>
+<link rel="Stylesheet" href="CSS/Waredndash.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <h2>Warden Panel</h2>
+    <a href="#">🏠 Dashboard</a>
+    <a href="#">🏗️Assigned Complaints</a>
+    <a href="#">📃Resolved Complaints</a>
+    <a href="#">📄Reports</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <!-- Navbar -->
+    <header class="navbar">
+      <span class="sidebar-toggle" onclick="toggleSidebar()">☰</span>
+      <h1 class="dashboard-title">Warden Dashboard</h1>
+      
+      <!-- Warden Profile -->
+      <div class="nav-actions">
+        <div class="warden-profile">
+          <img src="https://static.vecteezy.com/system/resources/previews/002/318/271/original/user-profile-icon-free-vector.jpg" alt="Warden">
+          <div class="warden-info">
+            <strong>Sharma</strong>
+            <span>Block A</span>
+          </div>
+
+          <!-- Dropdown Menu -->
+          <div class="dropdown-menu">
+            <a href="#">Profile</a>
+            <a href="#">Settings</a>
+            <a href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    
+    <section class="cards">
+      <div class="card blue">
+        <h2>45</h2>
+        <p>Total Complaints</p>
+      </div>
+      <div class="card green">
+        <h2>30</h2>
+        <p>Resolved <span>86%</span></p>
+      </div>
+      <div class="card red">
+        <h2>2</h2>
+        <p>Overdue <span>Needs Attention</span></p>
+      </div>
+      <div class="card orange">
+        <h2>18.5h</h2>
+        <p> <span>Improving</span></p>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="active">📋 Assigned Complaints</button>
+      <button>🔔 Follow-up</button>
+    </div>
+
+    <!-- Complaints Table -->
+    <section class="complaints-table">
+      <h3>Assigned Complaints <span>3 Total</span></h3>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Room</th>
+            <th>Type</th>
+            <th>Status</th>
+            <th>Time Left</th>
+            <th>Priority</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><a href="#">C-1234</a></td>
+            <td>205 <br> Block A</td>
+            <td>Water Leakage</td>
+            <td><span class="status resolved">resolved</span></td>
+            <td>Overdue</td>
+            <td><span class="priority urgent">Urgent</span></td>
+            <td><button class="btn green">Resolved</button></td>
+          </tr>
+          <tr>
+            <td><a href="#">C-1235</a></td>
+            <td>301 <br> Block A</td>
+            <td>AC Repair</td>
+            <td><span class="status inprogress">in-progress</span></td>
+            <td>Overdue</td>
+            <td><span class="priority high">High</span></td>
+            <td><button class="btn green">Mark Resolved</button></td>
+          </tr>
+          <tr>
+            <td><a href="#">C-1236</a></td>
+            <td>150 <br> Block A</td>
+            <td>Electrical</td>
+            <td><span class="status pending">pending</span></td>
+            <td>Overdue</td>
+            <td><span class="priority medium">Medium</span></td>
+            <td><button class="btn green">Mark Resolved</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+ <script src="JS/Wardendash.js"> </script>
+</body>
+</html>

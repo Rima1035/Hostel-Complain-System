@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="Stylesheet" href="CSS/Studentdash.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="Stunav">
+    <h3>Hostel Care</h3>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <div class="NewComplain"><a href="Registration.html">+ New Complain</a></div>
+      <div class="logo">🏢</div>
+    </div>
+  </nav>
+
+  <!-- Sidebar (under navbar) -->
+  <div class="sidebar">
+    <a href="#">🏠 Dashboard</a>
+    <a href="Registration.html">📃lodge Complaint</a>
+    <a href="#">📄 My Complaints</a>
+    <a href="#">👤 Profile</a>
+    <a href="#">🚪 Logout</a>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <section class="welcome-section">
+      <h2>Welcome , User</h2>
+      <p>Block ?, Room ? • Hostel ID: ?</p>
+
+      <!-- Hostel Blocks -->
+      <div class="blocks">
+        <div class="block a">Block A <br> Rector  Sharma <br> 95/100</div>
+        <div class="block b">Block B <br> Rector  Patel <br> 89/100</div>
+        <div class="block c">Block C<br>  Mahesh <br> 102/110</div>
+        <div class="block d">Block D <br> Rector  Kumar <br> 87/95</div>
+        <div class="block e">Block E <br> Rector Verma <br> 54/105</div>
+      </div>
+
+      <!-- Student Profile -->
+      <div class="student-profile">
+        <h3>Student Profile</h3>
+        <p><strong>Name:</strong> User</p>
+        <p><strong>Hostel ID:</strong> ?</p>
+        <p><strong>Block & Room:</strong> ?</p>
+        <p><strong>Email:</strong> User@student.edu</p>
+      </div>
+    </section>
+
+    <!-- Recent Complaints Section -->
+    <section class="recent-complaints">
+      <h2>Recent Complaints</h2>
+      <ul id="complaint-list"></ul>
+
+      <!-- Quick Actions -->
+      <div class="quick-actions">
+        <h3>Quick Actions</h3>
+        <button onclick="openForm()"><a href="#">Submit Complaint</a></button>
+        <button><a href="#">My Complaints</a></button>
+        <button><a href="#">Edit Profile</a></button>
+      </div>
+    </section>
+  </main>
+ <script src="JS/Studentdash.js"></script>
+</body>
+
+</html>

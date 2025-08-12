@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="Stylesheet" href="CSS/Registration.CSS"></link>
+</head>
+<body>
+    <div class="form">
+
+        <h1>New Complain</h1>
+        <p class="p">Describe your complain and we will resolve it</p1>
+        <!--1). Complain Titile-->
+        <div class="title">
+            <lable type="text">
+                <h3>Complain Title</h3>
+            </lable>
+            <input for="text" id="text" class="input-field" placeholder="Enter your complain" required />
+        </div>
+        <!--2). Type of complain-->
+        <h3 >Complaint Type</h3>
+        <div class=" Complain-types">
+            <div class="complaint-box blue" data-type="Water Issues">
+                💧 <strong>Water Issues</strong>
+                <p>Leakage, no water, low pressure</p>
+            </div>
+            <div class="complaint-box green" data-type="Food Quality">
+                🥗 <strong>Food Quality</strong><!--imp content indication with strong tag-->
+                <p>Mess food complaints</p>
+            </div>
+            <div class="complaint-box yellow" data-type="Electrical Issues">
+                ⚡ <strong>Electrical Issues</strong>
+                <p>Power outage, faulty wiring</p>
+            </div>
+            <div class="complaint-box purple" data-type="Internet/WiFi">
+                🌐 <strong>Internet/WiFi</strong>
+                <p>Connection problems</p>
+            </div>
+            <div class="complaint-box red" data-type="Pest Control">
+                🐜 <strong>Pest Control</strong>
+                <p>Insects, rodents</p>
+            </div>
+            <div class="complaint-box gray" data-type="Other Issues">
+                ⚠ <strong>Other Issues</strong>
+                <p>Any other problems</p>
+            </div>
+        </div>
+
+        <!--Selection of block, room, prb-->
+        <h3 >Location of the Issue</h3>
+        <div class="Selection">
+            <select class="input-field">
+                <option value="">Select Block</option>
+                <option value="A">Block A</option>
+                <option value="B">Block B</option>
+                <option value="C">Block C</option>
+            </select>
+            <input type="text" class="input-field" placeholder="Room number">
+            <input type="text" class="input-field" placeholder="e.g., bathroom, kitchen">
+        </div>
+
+        <!-- 5. Priority Level -->
+        <h3 >Priority Level</h3>
+        <div class="priority-level">
+            <div class="priority-box low" data-priority="Low">
+                <strong>Low</strong>
+                <p>Non-urgent issue</p>
+            </div>
+            <div class="priority-box medium" data-priority="Medium">
+                <strong>Medium</strong>
+                <p>Moderate priority</p>
+            </div>
+            <div class="priority-box high" data-priority="High">
+                <strong>High</strong>
+                <p>Urgent issue</p>
+            </div>
+            <div class="priority-box critical" data-priority="Critical">
+                <strong>Critical</strong>
+                <p>Emergency situation</p>
+            </div>
+        </div>
+
+        <!-- Hidden input for priority -->
+        <input type="hidden" id="selectedPriority" name="priorityLevel">
+
+        <!-- 6. Detailed Description -->
+        <h3 >Detailed Description</h3>
+        <textarea class="input-field" rows="4"
+            placeholder="Please provide detailed information about the issue..."></textarea>
+
+        <!-- 7. Attachments -->
+        <h3 >Attachments (Optional)</h3>
+        <input type="file" class="input-field" multiple>
+
+        <!-- 8. Submit Button -->
+        <button class="submit-btn"><a href="Studentdash.html">Submit Complaint</a></button>
+    </div>
+</body>
+</html>
